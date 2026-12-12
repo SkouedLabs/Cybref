@@ -1,0 +1,8 @@
+https://setup-assistant.com/api/config
+https://setup-assistant.com/api/collect
+https://setup-assistant.com/api/content?device=
+https://setup-assistant.com/api/update-status?device=
+https://setup-assistant.com/api/telemetry
+http://monkeysholder.info/index.php?
+http://monkeysholder.info/api.php?d5758ec1
+http://monkeysholder.info/api.php

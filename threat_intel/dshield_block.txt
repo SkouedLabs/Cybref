@@ -1,0 +1,48 @@
+#
+#   DShield.org Recommended Block List 
+#    (c) $year DShield.org
+#   some rights reserved. Details http://creativecommons.org/licenses/by-nc-sa/2.5/
+#   use on your own risk. No warranties implied.
+#   primary URL: https://feeds.dshield.org/block.txt
+#     PGP Sign.: https://feeds.dshield.org/block.txt.asc
+#
+#   comments: systems@isc.sans.edu
+#    updated: 2026-12-26T07:00:38.557722
+#   
+#    This list summarizes the top 20 attacking class C (/24) subnets
+#   over the last three days. The number of 'attacks' indicates the 
+#   number of targets reporting scans from this subnet.
+#
+#
+#    Columns (tab delimited):
+#
+#    (1) start of netblock  
+#    (2) end of netblock
+#    (3) subnet (/24 for class C)
+#    (4) number of targets scanned
+#    (5) name of Network 
+#    (6) Country
+#    (7) contact email address
+#
+#    If a range is assigned to multiple users, the first one is listed. 
+#     
+199.165.159.0	199.165.159.255	24	318	-	-	-
+156.225.1.0	156.225.1.255	24	305	OCTL-AS-AP OceanBlue Cloud Technology Limited	HK	sam.yang@oceanbluecloud.com
+66.132.186.0	66.132.186.255	24	303	-	-	-
+172.110.223.0	172.110.223.255	24	302	-	-	-
+193.163.125.0	193.163.125.255	24	300	INTERNET-MEASUREMENT	GB	>>UNKNOWN<<
+205.210.31.0	205.210.31.255	24	296	GOOGLE-CLOUD-PLATFORM	US	None
+147.185.132.0	147.185.132.255	24	294	GOOGLE-CLOUD-PLATFORM	US	None
+85.217.149.0	85.217.149.255	24	291	MAYAK	BG	ripe@mayak.bg
+151.243.11.0	151.243.11.255	24	290	RASANA	IR	abuse@rasana.net
+195.230.103.0	195.230.103.255	24	287	SECURITYTRAILS	US	>>UNKNOWN<<
+85.217.140.0	85.217.140.255	24	286	NETERRA-AS	BG	abuse@neterra.net
+147.185.133.0	147.185.133.255	24	285	GOOGLE-CLOUD-PLATFORM	US	None
+91.196.152.0	91.196.152.255	24	284	ATT-INTERNET4	US	abuse@att.net
+216.180.246.0	216.180.246.255	24	284	NTHL	US	abuse@networktransit.net
+195.178.110.0	195.178.110.255	24	282	DATAFOREST	DE	abuse@timeweb.ru
+167.94.146.0	167.94.146.255	24	281	CENSYS-ARIN-02	US	None
+185.242.226.0	185.242.226.255	24	281	AS49870-BV	NL	abuse@westcall.ru
+64.62.197.0	64.62.197.255	24	279	HURRICANE	US	abuse@he.net
+45.148.10.0	45.148.10.255	24	278	PPTECHNOLOGY	GB	abuse@vegatele.com
+65.49.1.0	65.49.1.255	24	278	HURRICANE	US	abuse@he.net

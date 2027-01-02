@@ -1,0 +1,48 @@
+#
+#   DShield.org Recommended Block List 
+#    (c) $year DShield.org
+#   some rights reserved. Details http://creativecommons.org/licenses/by-nc-sa/2.5/
+#   use on your own risk. No warranties implied.
+#   primary URL: https://feeds.dshield.org/block.txt
+#     PGP Sign.: https://feeds.dshield.org/block.txt.asc
+#
+#   comments: systems@isc.sans.edu
+#    updated: 2027-01-02T07:15:39.575243
+#   
+#    This list summarizes the top 20 attacking class C (/24) subnets
+#   over the last three days. The number of 'attacks' indicates the 
+#   number of targets reporting scans from this subnet.
+#
+#
+#    Columns (tab delimited):
+#
+#    (1) start of netblock  
+#    (2) end of netblock
+#    (3) subnet (/24 for class C)
+#    (4) number of targets scanned
+#    (5) name of Network 
+#    (6) Country
+#    (7) contact email address
+#
+#    If a range is assigned to multiple users, the first one is listed. 
+#     
+65.49.1.0	65.49.1.255	24	316	HURRICANE	US	abuse@he.net
+66.132.195.0	66.132.195.255	24	308	-	-	-
+64.62.197.0	64.62.197.255	24	306	HURRICANE	US	abuse@he.net
+199.165.159.0	199.165.159.255	24	306	-	-	-
+66.132.172.0	66.132.172.255	24	301	-	-	-
+205.210.31.0	205.210.31.255	24	299	GOOGLE-CLOUD-PLATFORM	US	None
+66.132.159.0	66.132.159.255	24	298	-	-	-
+185.242.226.0	185.242.226.255	24	297	AS49870-BV	NL	abuse@westcall.ru
+198.235.24.0	198.235.24.255	24	297	GOOGLE-CLOUD-PLATFORM	US	None
+85.217.140.0	85.217.140.255	24	296	NETERRA-AS	BG	abuse@neterra.net
+151.243.11.0	151.243.11.255	24	290	RASANA	IR	abuse@rasana.net
+216.180.246.0	216.180.246.255	24	289	NTHL	US	abuse@networktransit.net
+66.132.186.0	66.132.186.255	24	288	-	-	-
+85.217.149.0	85.217.149.255	24	288	MAYAK	BG	ripe@mayak.bg
+147.185.132.0	147.185.132.255	24	288	GOOGLE-CLOUD-PLATFORM	US	None
+216.25.90.0	216.25.90.255	24	288	-	-	-
+77.239.124.0	77.239.124.255	24	286	-	-	-
+104.234.112.0	104.234.112.255	24	286	ZEN-ECN	US	abuse@zenlayer.com
+195.230.103.0	195.230.103.255	24	286	SECURITYTRAILS	US	>>UNKNOWN<<
+65.49.20.0	65.49.20.255	24	285	HURRICANE	US	abuse@he.net
